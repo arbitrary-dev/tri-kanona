@@ -1,6 +1,6 @@
 .PHONY: all clean text.pdf
 
-VERSION := 1.8
+VERSION := 1.8.0
 
 all: standalone.pdf booklet.pdf
 	cp standalone.pdf tri-kanona-$(VERSION).pdf
